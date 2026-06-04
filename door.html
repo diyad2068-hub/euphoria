@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Memory Room</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="room">
+
+    <div id="message"></div>
+
+    <a href="doors.html">
+        <button>Open Another Door</button>
+    </a>
+
+</div>
+
+<script>
+
+let random =
+Math.floor(Math.random() * 39) + 1;
+
+document.getElementById("message").innerHTML =
+
+`
+<img
+src="images/pic (${random}).jpeg"
+class="memory-photo">
+`;
+
+</script>
+
+</body>
+</html>

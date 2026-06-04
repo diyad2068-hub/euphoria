@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>euphoria</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<link
+href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&display=swap"
+rel="stylesheet">
+<body>
+
+<div class="container">
+
+   <h1>✦ Euphoria ✦</h1>
+    <p>
+Choose a door.
+See what you find.
+</p>
+
+    <div class="doors" id="doors"></div>
+
+</div>
+
+<script>
+
+let container =
+document.getElementById("doors");
+
+for(let i=1;i<=39;i++){
+
+   if(i==50){
+
+container.innerHTML +=
+`
+<a href="door.html?id=50">
+<div class="door final-door"></div>
+</a>
+`;
+
+}
+
+else{
+
+container.innerHTML +=
+`
+<a href="door.html?id=${i}">
+<div class="door"></div>
+</a>
+`;
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
